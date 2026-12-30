@@ -1,11 +1,16 @@
 {
-  "updated": "2026-12-30T07:07:39.994931+09:00",
+  "updated": "2026-12-31T08:52:34.007314+09:00",
   "market": "포항",
   "results": [
     {
+      "date": "2026-12-31",
+      "count": 0,
+      "status": "조회 결과 0건"
+    },
+    {
       "date": "2026-12-30",
-      "count": null,
-      "status": "조회 실패"
+      "count": 299,
+      "status": "수집 성공"
     },
     {
       "date": "2026-12-29",
@@ -19,21 +24,16 @@
     },
     {
       "date": "2026-12-27",
-      "count": null,
-      "status": "조회 실패"
+      "count": 0,
+      "status": "조회 결과 0건"
     },
     {
       "date": "2026-12-26",
-      "count": null,
-      "status": "조회 실패"
+      "count": 810,
+      "status": "수집 성공"
     },
     {
       "date": "2026-12-25",
-      "count": null,
-      "status": "조회 실패"
-    },
-    {
-      "date": "2026-12-24",
       "count": null,
       "status": "조회 실패"
     }
